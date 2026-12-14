@@ -1,0 +1,104 @@
+/* ============================================================
+   Dercu Starter Kit — tokens.css
+   สี ฟอนต์ ระยะ และมุมโค้งของทั้งเว็บอยู่ที่ไฟล์นี้ไฟล์เดียว
+   เปลี่ยนธีม: แก้ data-palette ที่แท็ก <html> ใน index.html
+   ธีมที่มี: ruby · pearl · noir · butter · mono · leaf · blush
+   กติกา: ห้ามใส่ค่าสีหรือฟอนต์ตรง ๆ ในไฟล์อื่น ให้เรียกผ่าน var(--...)
+   ============================================================ */
+
+:root {
+  color-scheme: light dark;
+  --font-display: "Playfair Display", "Noto Serif Thai", Georgia, serif;
+  --font-body: "Manrope", "IBM Plex Sans Thai", "Noto Sans Thai", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", "IBM Plex Sans Thai", ui-monospace, monospace;
+
+  --step--1: 0.875rem;
+  --step-0: 1rem;
+  --step-1: 1.25rem;
+  --step-2: clamp(1.6rem, 1.2rem + 1.4vw, 2.2rem);
+  --step-3: clamp(2.2rem, 1.5rem + 2.6vw, 3.4rem);
+  --step-4: clamp(2.6rem, 1.6rem + 4vw, 4.6rem);
+
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: clamp(3rem, 2rem + 4vw, 6rem);
+
+  --radius: 14px;
+  --radius-pill: 999px;
+  --max: 1240px;
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
+/* ruby — แดงไวน์ เทาอุ่น (AURAVÉE) */
+[data-palette="ruby"], :root[data-palette="ruby"][data-theme] {
+  color-scheme: light;           /* ธีมนี้สว่างเสมอ ไม่เปลี่ยนตามโหมดมืดของเครื่อง */
+  --bg: #ffffff;
+  --surface: #f4f1ef;
+  --card: #cdc3bf;               /* สีพื้นรูปสินค้า (เทาอุ่น) */
+  --ink: #1b1314;
+  --muted: #6d6163;
+  --line: #e6e0dd;
+  --accent: #7a0e1b;             /* แดงไวน์: หัวข้อ ปุ่ม ราคา */
+  --accent-ink: #ffffff;
+  --silver: linear-gradient(135deg, #f4f1ef, #cdc3bf);
+  --pearl: linear-gradient(120deg, #ffffff, #f4f1ef);
+}
+
+/* pearl — ขาวมุก เงิน ฟ้าน้ำแข็ง (AURAVÉE) */
+[data-palette="pearl"] {
+  --bg: light-dark(#ffffff, #0f1013);
+  --surface: light-dark(#f4f5f7, #17191d);
+  --card: #ffffff;               /* รูปสินค้าพื้นขาว การ์ดจึงขาวทั้งสองโหมด */
+  --ink: light-dark(#15171c, #eef0f3);
+  --muted: light-dark(#5d636e, #a3a9b3);
+  --line: light-dark(#e2e5ea, #2a2d33);
+  --accent: light-dark(#2f4a5c, #b9d3e2);   /* น้ำเงินเทาเหล็ก ใช้กับปุ่มและราคา */
+  --accent-ink: light-dark(#ffffff, #0f1013);
+  --silver: linear-gradient(135deg, #f7f8fa 0%, #c9ced6 45%, #f2f4f7 60%, #aeb5bf 100%);
+  --pearl: linear-gradient(120deg, #ffffff 0%, #eef4f8 40%, #f6eff6 70%, #ffffff 100%);
+}
+
+/* noir — ดำ งาช้าง */
+[data-palette="noir"] {
+  --bg: #0c0c0d; --surface: #151516; --card: #1b1b1d;
+  --ink: #f3efe7; --muted: #a39d93; --line: #2b2a28;
+  --accent: #e8e1d3; --accent-ink: #0c0c0d;
+  --silver: linear-gradient(135deg, #3a3a3c, #8d8a84 50%, #3a3a3c);
+  --pearl: linear-gradient(120deg, #151516, #1f1e1d);
+}
+
+/* butter — เหลืองเนย อบอุ่น */
+[data-palette="butter"] {
+  --bg: light-dark(#fff8e6, #1a1508); --surface: light-dark(#fff1c9, #241d0c); --card: #ffffff;
+  --ink: light-dark(#2a2210, #fbf1d6); --muted: light-dark(#6e5f3c, #c9b98f); --line: light-dark(#efe0b4, #3a3018);
+  --accent: light-dark(#c2410c, #fdba74); --accent-ink: light-dark(#ffffff, #1a1508);
+  --silver: linear-gradient(135deg, #fff1c9, #f2d98a); --pearl: linear-gradient(120deg, #fff8e6, #fff1c9);
+}
+
+/* mono — ขาวดำล้วน */
+[data-palette="mono"] {
+  --bg: light-dark(#ffffff, #0a0a0a); --surface: light-dark(#f2f2f2, #161616); --card: #ffffff;
+  --ink: light-dark(#0a0a0a, #f5f5f5); --muted: light-dark(#555555, #aaaaaa); --line: light-dark(#dddddd, #2a2a2a);
+  --accent: light-dark(#0a0a0a, #f5f5f5); --accent-ink: light-dark(#ffffff, #0a0a0a);
+  --silver: linear-gradient(135deg, #eeeeee, #bbbbbb); --pearl: linear-gradient(120deg, #ffffff, #f2f2f2);
+}
+
+/* leaf — เขียวใบไม้ ธรรมชาติ */
+[data-palette="leaf"] {
+  --bg: light-dark(#f6f8f2, #0e140c); --surface: light-dark(#e8efdf, #162013); --card: #ffffff;
+  --ink: light-dark(#1b2616, #edf3e6); --muted: light-dark(#56664c, #a9b99c); --line: light-dark(#d5e0c8, #26331f);
+  --accent: light-dark(#2f6b2a, #9fd38f); --accent-ink: light-dark(#ffffff, #0e140c);
+  --silver: linear-gradient(135deg, #e8efdf, #c6d6b3); --pearl: linear-gradient(120deg, #f6f8f2, #e8efdf);
+}
+
+/* blush — ชมพูนุ่ม */
+[data-palette="blush"] {
+  --bg: light-dark(#fff6f6, #1a0f11); --surface: light-dark(#fde8ea, #24151a); --card: #ffffff;
+  --ink: light-dark(#2b1519, #fbe9ec); --muted: light-dark(#7a5259, #c9a3aa); --line: light-dark(#f3d3d8, #3a2228);
+  --accent: light-dark(#a8324a, #f4a3b3); --accent-ink: light-dark(#ffffff, #1a0f11);
+  --silver: linear-gradient(135deg, #fde8ea, #f0c4cc); --pearl: linear-gradient(120deg, #fff6f6, #fde8ea);
+}

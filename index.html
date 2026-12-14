@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="th" data-palette="ruby">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURAVÉE Laboratoire</title>
+<meta name="claude:search" content="Multi-page storefront for AURAVÉE Laboratoire, a fictional French-style laboratory skincare brand with ruby-red glass packaging, used as sample data in a Thai vibe-coding workshop. It has Home, Shop, product, About and Contact pages with editorial italic serif headlines, styled product photography, an ingredient diagram and buy links to Shopee and TikTok Shop. Looks like a luxury beauty e-commerce website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans+Thai:wght@400;500;600&family=Noto+Serif+Thai:wght@500;600&display=swap">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="home">
+<div id="hdr"></div>
+
+<section class="hero" aria-label="AURAVÉE Laboratoire">
+  <span class="g" aria-hidden="true"></span>
+  <div class="t"><h1 class="display xl">Skin, made<br>precisely.</h1></div>
+  <div class="m" role="img" aria-label="ขวดปั๊ม กระปุกครีม และขวดเซรั่มสีแดงทับทิมของ AURAVÉE วางซ้อนกัน"></div>
+  <div class="b">
+    <a class="btn" href="shop.html">Explore the collection</a>
+    <p>สกินแคร์สูตรแม่นยำจากห้องแล็บ บอกความเข้มข้นบนฉลากทุกขวด เพื่อการดูแลผิวที่เรียบง่ายในทุกวัน</p>
+  </div>
+</section>
+
+<section class="band" id="signatures">
+  <div class="wrap">
+    <div class="sig-head">
+      <h2 class="display lg">The Signatures</h2>
+      <a class="shopnow" href="shop.html">View all formulas</a>
+    </div>
+    <div class="sig" id="sig"></div>
+  </div>
+</section>
+
+<section class="glow" aria-label="Glow, gently">
+  <div class="in">
+    <h2 class="display">Glow,<br>gently.</h2>
+    <p>ผิวที่ดูสุขภาพดีเริ่มจากขั้นตอนที่ทำได้ทุกวัน เลือกสูตรที่เหมาะกับช่วงเวลาของคุณ แล้วใช้ต่อเนื่อง</p>
+    <a class="btn" href="#ritual">ดูขั้นตอนเช้าและคืน</a>
+  </div>
+</section>
+
+<section class="band alt" id="actives">
+  <div class="wrap">
+    <div class="act-head"><h2 class="display lg">Key Active Ingredients.</h2><p class="muted">สารสำคัญที่บอกความเข้มข้นไว้บนชื่อสินค้า</p></div>
+    <div class="dia" id="dia">
+      <div class="core"><img src="images/web/cream-top.webp" alt="เนื้อครีมสีขาวเนียนในกระปุกแก้วสีแดง มองจากด้านบน" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="ritual">
+  <div class="wrap">
+    <h2 class="display lg">The Ritual.</h2>
+    <p class="muted" style="margin-top:10px">ลำดับการใช้ที่แนะนำ จากเนื้อบางไปเนื้อหนา กดที่รูปเพื่อดูสินค้า</p>
+    <div class="rit" id="rit"></div>
+  </div>
+</section>
+
+<section class="join" aria-label="Join us">
+  <div class="in">
+    <h2>JOIN US</h2>
+    <p>กดติดตามร้าน AURAVÉE เพื่อรับข่าวสินค้าใหม่และสิทธิ์ซื้อชุดลิมิเต็ดก่อนใคร</p>
+    <div class="row"><a class="btn" data-shop="shopee" href="#">ติดตามบน Shopee</a><a class="btn line" data-shop="tiktok" href="#">ติดตามบน TikTok Shop</a></div>
+  </div>
+</section>
+
+<div id="ftr"></div>
+<script src="data/brand.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
